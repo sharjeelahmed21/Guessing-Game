@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colorful Number Guess Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎲 Number Guessing Game</h1>
+  <p>Guess a number between <b>1</b> and <b>100</b>.</p>
+
+  <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100">
+  <div class="buttons">
+    <button onclick="checkGuess()" id="guessBtn">Submit Guess</button>
+    <button onclick="resetGame()">🔄 Reset</button>
+  </div>
+
+  <div class="message" id="message">Start guessing...</div>
+  <div class="attempts">Attempts: <span id="attempts">0</span> / 10</div>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
